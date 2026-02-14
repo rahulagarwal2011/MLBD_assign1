@@ -1,0 +1,17 @@
+# Ignore data folder
+data/
+
+# Ignore Spark artifacts
+artifacts/
+spark-warehouse/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore logs
+*.log
+
+# Ignore system files
+.DS_Store
