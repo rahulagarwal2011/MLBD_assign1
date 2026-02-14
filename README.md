@@ -1,4 +1,4 @@
-# 📘 CSL7110 -- Big Data Engineering Assignment
+# CSL7110 -- Big Data Engineering Assignment
 
 **Name:** Rahul Agarwal\ M25DE1040
 **Course:** CSL7110 -- Machine Learning with Big Data\
